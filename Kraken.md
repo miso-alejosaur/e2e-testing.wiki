@@ -13,3 +13,4 @@
 - La acción "I navigate to page" solo tiene implementación por defecto para recibir un parámetro, por tanto no pueden ser usadas variables sin crear una implementación personalizada.
 - No existe una opción para no guardar pantallazos, lo cual puede llenar rapidamente el almacenamiento mientras se crean los escenarios.
 - No existe modo de ejecutar solo algunos .feature
+- Los comandos de esperar mensaje tienen un tiempo máximo de espera que no es configurable, esto hace que sea necesario enviar varios mensajes si un usuario tiene que realizar varias acciones mientras otro espera, esto puede hacer que sea difícil entender el escenario, y también puede afectar el performance del test.
