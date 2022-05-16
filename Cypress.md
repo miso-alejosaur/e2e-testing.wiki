@@ -1,5 +1,9 @@
 # Ventajas
-- 
+- Buena interfaz gráfica
+- Modo CLI
+- Muy buena documentación
+- Amplia variedad de selectores y plugins para agregar otros
+- Fácil de aprender a usar
 
 # Desventajas 
 - Sólo disponible para Javascript
