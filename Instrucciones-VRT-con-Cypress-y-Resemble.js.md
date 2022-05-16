@@ -30,5 +30,9 @@ touch index.js # Instrucciones para el funcionamiento de la prueba de regresión
 touch config.json  # configuraciones de parámetros para la prueba
 ```
 Para ver el detalle revise los siguientes archivos 
+
 - [index.js](https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/index.js)
 - [config.json](https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/config.json)
+
+- [Documentación Oficial](https://rsmbl.github.io/Resemble.js/)
+
