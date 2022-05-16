@@ -21,5 +21,14 @@ npm install --save-dev cypress-cucumber-preprocessor  # Instalar cucumber para B
 npm install resemblejs # Para analizar las imágenes
 ```
 
-Se instalan las dependencias de cypress, cucumber y resamble.js
+Se instalan las dependencias de cypress, cucumber y resemble.js
 
+### Archivos para configurar y controlar Resemble.js
+
+```
+touch index.js # Instrucciones para el funcionamiento de la prueba de regresión visual
+touch config.json  # configuraciones de parámetros para la prueba
+```
+Para ver el detalle revise los siguientes archivos 
+- [index.js](https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/index.js)
+- [config.json](https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/config.json)
