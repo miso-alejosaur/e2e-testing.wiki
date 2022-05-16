@@ -23,6 +23,19 @@ npm install resemblejs # Para analizar las imágenes
 
 Se instalan las dependencias de cypress, cucumber y resemble.js
 
+### Escenarios Analizados con cypress
+
+| Escenario | Detalle | Archivo Pruebas |
+| ------------- | ------------- |------------- |
+| 1  | Crear un post y que este sea visible para el usuario.  | [escenario-1.js](https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/cypress/integration/resource/escenario-1/escenario-1.js)  |
+| 2  | Crear un post con tag y que sea filtrable por el usuario según su tag.  | [escenario-2.js](https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/cypress/integration/resource/escenario-2/escenario-2.js)  |
+| 3  | Crear un post con tag, y buscarlo en el listado de administracion filtrando por tag.  | [escenario-3.js](https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/cypress/integration/resource/escenario-3/escenario-3.js)  |
+| 7  | Crear un post y que este sea visible para el usuario, despublicarlo y que el usuario no pueda verlo.  | [escenario-7.js](https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/cypress/integration/resource/escenario-7/escenario-7.js)  |
+| 8  | Crear un post y despublicarlo, revisar que este quede en la sección de drafts.  | [escenario-8.js](https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/cypress/integration/resource/escenario-8/escenario-8.js)  |
+
+
+
+
 ### Archivos para configurar y controlar Resemble.js
 
 ```
