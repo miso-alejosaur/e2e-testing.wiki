@@ -49,6 +49,8 @@ Para ver el detalle revise los siguientes archivos
 
 - [Documentación Oficial](https://rsmbl.github.io/Resemble.js/)
 
+Cada carpeta de imágenes de cada escenario analizado con Cypress se dejo en una carpeta llamada [screenshot](https://github.com/miso-alejosaur/e2e-testing/tree/main/resemble-cypress/screenshots) separado por cada versión Ghost que fue analizada para estos escenarios.
+
 
 El reporte de salida de las pruebas hechas con resemble puede verse desde [acá](https://htmlpreview.github.io/?https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/results/report.html)
 
