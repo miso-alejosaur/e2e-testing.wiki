@@ -1,0 +1,1 @@
+Para ejecutar estas pruebas se prepararon las dos versiones para ejecutar via Docker.
