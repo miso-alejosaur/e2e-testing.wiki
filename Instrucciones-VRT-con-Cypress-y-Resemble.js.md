@@ -36,3 +36,6 @@ Para ver el detalle revise los siguientes archivos
 
 - [Documentación Oficial](https://rsmbl.github.io/Resemble.js/)
 
+
+El reporte de salida de las pruebas hechas con resemble puede verse desde [acá](https://htmlpreview.github.io/?https://github.com/miso-alejosaur/e2e-testing/blob/main/resemble-cypress/results/report.html)
+
