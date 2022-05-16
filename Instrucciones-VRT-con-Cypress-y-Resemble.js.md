@@ -11,3 +11,15 @@ Esta `versión 3.42.0` queda visible desde el puerto 3001 (http://localhost:3001
 Para el caso de la `versión 4.44.0` queda visible desde el puerto 3002 (http://localhost:3002/ghost).
 
 `docker run -d -e url=http://localhost:3002 -p 3002:2368 --name ghost_4.44.0 ghost:4.44.0`
+
+### Iniciar Proyecto de cero.
+
+```
+npm init  #inicializar un proyecto
+npm install cypress --save-dev  #instalar cypress
+npm install --save-dev cypress-cucumber-preprocessor  # Instalar cucumber para BDD
+npm install resemblejs # Para analizar las imágenes
+```
+
+Se instalan las dependencias de cypress, cucumber y resamble.js
+
