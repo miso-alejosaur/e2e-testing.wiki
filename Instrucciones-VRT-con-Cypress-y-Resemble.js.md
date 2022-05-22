@@ -17,6 +17,7 @@ Para el caso de la `versión 4.44.0` queda visible desde el puerto 3002 (http://
 ```
 npm init  #inicializar un proyecto
 npm install cypress --save-dev  #instalar cypress
+./node_modules/.bin/cypress open #abrir cypress
 npm install --save-dev cypress-cucumber-preprocessor  # Instalar cucumber para BDD
 npm install resemblejs # Para analizar las imágenes
 ```
